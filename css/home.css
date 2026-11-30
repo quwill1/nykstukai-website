@@ -1,0 +1,71 @@
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 700px;
+  background-color: #014e56;
+  color: #fff;
+}
+
+.hero__container {
+  position: relative;
+  z-index: 1;
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 250px 0 0;
+  display: grid;
+  grid-template-columns: 635px 445px;
+  column-gap: 30px;
+  align-items: start;
+}
+
+.hero__title {
+  margin: 0;
+  font-size: 100px;
+  line-height: 1;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.hero__accent {
+  color: #f67e7e;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+height: 195px;
+}
+
+.hero__line {
+  display: block;
+  width: 40px;
+  height: 4px;
+  background-color: #79c8c7;
+}
+
+.hero__text {
+  margin: 0;
+font-size: 16px;
+line-height: 24px;
+font-weight: 500;
+}
+
+.hero__decor {
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+    user-select: none;
+}
+
+.hero__decor--left{
+    top: 190px;
+    left: 0;
+    width: 140px;
+}
+
+.hero__decor--right {
+    bottom: 0;
+    right: max(0px, calc((100% - 1110px) / 2));
+    width: 360px;
+}
