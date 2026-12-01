@@ -45,9 +45,9 @@ height: 195px;
 }
 
 .hero__text {
-  margin: 0;
+margin: 0;
 font-size: 16px;
-line-height: 24px;
+line-height: 28px;
 font-weight: 500;
 }
 
@@ -59,13 +59,13 @@ font-weight: 500;
 }
 
 .hero__decor--left{
-    top: 190px;
-    left: 0;
-    width: 140px;
+    top: 250px;
+    left: -100px;
+    width: 200px;
 }
 
 .hero__decor--right {
     bottom: 0;
-    right: max(0px, calc((100% - 1110px) / 2));
-    width: 360px;
+    right: max(0px, calc((100% - 1110px) / 2)); 
+    width: 358px;
 }
