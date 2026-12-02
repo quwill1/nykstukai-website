@@ -1,3 +1,86 @@
+:root {
+  --color-white: #FFFFFF;
+  --color-rapture-blue: #79C8C7;
+  --color-police-blue: #2C6269;
+  --color-light-coral: #F67E7E;
+  --color-sacramento-state-green: #012F34;
+  --color-light-breeze: #C4FFFE;
+  --color-dark-green: #002529;
+  --color-deep-jungle-green: #004047;
+  --color-midnight-green: #014E56;
+
+  --font-primary: 'Livvic', sans-serif;
+  --container-width: 1110px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+ul,
+ol,
+li {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+
+body {
+  max-width: 1440px;
+  font-family: var(--font-primary);
+  font-size: 15px;
+  line-height: 28px;
+  font-weight: 600;
+  color: var(--color-white);
+  background-color: var(--color-midnight-green);
+  max-width: 1440px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  max-width: calc(var(--container-width)+48px);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
 .about-hero-title{
   margin: 0;
   width:350px;
@@ -7,7 +90,85 @@
   font-weight: bold;
   color: #ffffff;
 }
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+padding: 0 24px;
+}
 
+.header {
+  padding-top: 73px;
+}
+
+.header-container {
+display: flex;
+align-items: center;
+min-height: 48px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  width: 160px;
+  height: 40px;
+  margin-right: 80px;
+}
+
+.logo img {
+  width: 100%;
+  height: auto;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 140px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-link {
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link:active,
+.nav-link.active {
+  color: #f67e7e;
+}
+
+.a-contact-us {
+display: inline-flex;
+justify-content: center;
+align-items: center;
+width: 153px;
+height: 48px;
+margin-left: auto;
+border: 2px solid #ffffff;
+border-radius: 24px;
+font-size: 18px;
+line-height: 28px;
+font-weight: 600;
+color: #ffffff;
+text-decoration: none;
+box-sizing: border-box;
+transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.a-contact-us:hover,
+.a-contact-us:active,
+.a-contact-us.active {
+background-color: #ffffff;
+color: #002529;
+border-color: #ffffff;
+}
 
 .footer {
   background-color: #002529;
