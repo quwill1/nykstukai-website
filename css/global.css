@@ -26,7 +26,8 @@
   margin: 0;
   font-size: 64px;
   line-height: 100px;
-  max-width: 350px;
+  font-family: "Livvic";
+  width: 350px;
   font-weight: 700;
   color: #ffffff;
 }
