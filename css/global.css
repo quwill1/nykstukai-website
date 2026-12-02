@@ -26,6 +26,7 @@
   margin: 0;
   font-size: 64px;
   line-height: 100px;
+  max-width: 350px;
   font-weight: 700;
   color: #ffffff;
 }
@@ -33,6 +34,7 @@
 .about-hero-content {
   position: relative;
   max-width: 730px;
+  max-height: 156px;
   padding-top: 44px;
 }
 
