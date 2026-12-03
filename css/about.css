@@ -43,3 +43,8 @@
   background-repeat: no-repeat;
   background-size: contain;
 }
+.clients {
+  position: relative;
+  background-color: #012f34;
+  padding: 106px 0;
+}
