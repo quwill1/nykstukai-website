@@ -92,6 +92,7 @@
 
 .manage__title {
   position: relative;
+  padding-right: 150px;
   margin: 0;
   font-size: 40px;
   line-height: 48px;
@@ -121,6 +122,7 @@
   grid-template-columns: 95px 1fr;
   align-items: start;
   min-height: 94px;
+  margin-top: 36px;
 }
 
 .manage__icon {

@@ -142,7 +142,7 @@ h4 {
 .container {
   display: flex;
   align-items: center;
-  max-width: calc(var(--container-width)+48px);
+  max-width: calc(var(--container-width) + 48px);
   margin: 0 auto;
   padding: 0 24px;
   max-width: 1158px;
@@ -331,7 +331,6 @@ body {
   margin: 0;
 }
 
-/* Utility classes */
 .visually-hidden {
   position: absolute;
   width: 1px;
