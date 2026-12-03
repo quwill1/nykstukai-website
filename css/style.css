@@ -50,3 +50,64 @@ body {
   background-color: #012f34;
   color: #ffffff;
 }
+.cta-banner {
+  position: relative;
+  overflow: hidden;
+  background-color: #f67e7e;
+  padding: 76px 24px;
+  font-family: "Livvic", sans-serif;
+}
+
+.cta-banner::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 200px;
+  height: 144px;
+  background-image: url("../assets/images/Group 8.svg");
+  background-repeat: no-repeat;
+  background-size: contain;
+  pointer-events: none;
+}
+
+.cta-banner__container {
+  position: relative;
+  z-index: 1;
+  max-width: 917px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.cta-banner__title {
+  margin: 0;
+  color: #012f34;
+  font-family: "Livvic", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.cta-banner__btn {
+  display: inline-block;
+  padding: 9px 32px 11px;
+  border: 2px solid #012f34;
+  border-radius: 24px;
+  color: #012f34;
+  font-family: "Livvic", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 28px;
+  text-decoration: none;
+  transition:
+    background-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.cta-banner__btn:hover {
+  background-color: #012f34;
+  color: #ffffff;
+}
