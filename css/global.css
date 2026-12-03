@@ -1,15 +1,82 @@
+@font-face {
+  font-family: "Livvic";
+  src: url(https://fonts.googleapis.com/css2?family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&display=swap);
+  font-weight: Bold;
+  font-style: normal;
+}
+
+.about-hero {
+  position: relative;
+  overflow: hidden;
+  background-color: #014e56;
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+.about-hero-container {
+  max-width: 1110px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.about-hero-title {
+  margin: 0;
+  font-size: 64px;
+  line-height: 100px;
+  font-family: "Livvic";
+  width: 350px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.about-hero-content {
+  position: relative;
+  max-width: 730px;
+  max-height: 156px;
+  padding-top: 44px;
+}
+
+.about-hero-content::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50px;
+  height: 4px;
+  background-color: #f67e7e;
+}
+
+.about-hero-text {
+  margin: 0;
+  font-family: "Livvic";
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.about-hero-decor {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
 :root {
-  --color-white: #FFFFFF;
-  --color-rapture-blue: #79C8C7;
-  --color-police-blue: #2C6269;
-  --color-light-coral: #F67E7E;
-  --color-sacramento-state-green: #012F34;
-  --color-light-breeze: #C4FFFE;
+  --color-white: #ffffff;
+  --color-rapture-blue: #79c8c7;
+  --color-police-blue: #2c6269;
+  --color-light-coral: #f67e7e;
+  --color-sacramento-state-green: #012f34;
+  --color-light-breeze: #c4fffe;
   --color-dark-green: #002529;
   --color-deep-jungle-green: #004047;
-  --color-midnight-green: #014E56;
+  --color-midnight-green: #014e56;
 
-  --font-primary: 'Livvic', sans-serif;
+  --font-primary: "Livvic", sans-serif;
   --container-width: 1110px;
 }
 
@@ -54,7 +121,6 @@ button {
   cursor: pointer;
 }
 
-
 body {
   max-width: 1440px;
   font-family: var(--font-primary);
@@ -79,6 +145,101 @@ h4 {
   max-width: calc(var(--container-width)+48px);
   margin: 0 auto;
   padding: 0 24px;
+  max-width: 1158px;
+}
+
+.about-hero-title {
+  margin: 0;
+  width: 350px;
+  font-family: "Livvic", sans-serif;
+  font-size: 64px;
+  line-height: 100px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header {
+  padding-top: 73px;
+  background-color: #014e56;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  width: 160px;
+  height: 40px;
+  margin-right: 80px;
+}
+
+.logo img {
+  width: 100%;
+  height: auto;
+}
+
+.nav-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 140px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-link {
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link:active,
+.nav-link.active {
+  color: #f67e7e;
+}
+
+.a-contact-us {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 153px;
+  height: 48px;
+  margin-left: auto;
+  border: 2px solid #ffffff;
+  border-radius: 24px;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 600;
+  color: #ffffff;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.a-contact-us:hover,
+.a-contact-us:active,
+.a-contact-us.active {
+  background-color: #ffffff;
+  color: #002529;
+  border-color: #ffffff;
 }
 
 .footer {
