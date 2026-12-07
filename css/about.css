@@ -4,6 +4,12 @@
   font-weight: 700;
   font-style: normal;
 }
+@font-face {
+  font-family: "Livvic";
+  src: url("../assets/fonts/Livvic-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+}
 .clients-logo-list {
   list-style: none;
   padding: 0;
@@ -47,4 +53,111 @@
   position: relative;
   background-color: #012f34;
   padding: 106px 0;
+}
+.directors {
+  background-color: #004047;
+  padding: 140px 0;
+  position: relative;
+}
+.directors h2 {
+  text-align: center;
+  margin-bottom: 48px;
+  font-size: 48px;
+}
+.directors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 30px;
+  row-gap: 48px;
+  max-width: 1110px;
+  margin: 0 auto;
+}
+.director-card {
+  background-color: #012f34;
+  text-align: center;
+  padding: 32px 24px;
+  position: relative;
+  min-height: 136px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 253px;
+  box-sizing: border-box;
+}
+.director-card img {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.director-card h3 {
+  font-size: 18px;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  color: #79c8c7;
+}
+.director-card button {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  border: none;
+  background-color: #f67e7e;
+  color: #012f34;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  position: absolute;
+  bottom: -24px;
+}
+.director-card p {
+  font-family: "Livvic", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  font-style: italic;
+  line-height: 25px;
+  margin: 0;
+  transform: translateY(-10px);
+}
+.directors::before {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  top: 0px;
+  left: 0;
+  background-image: url("../assets/images/VIrsusKaire.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.directors::after {
+  content: "";
+  position: absolute;
+  width: 147px;
+  height: 100px;
+  bottom: 0;
+  right: 0;
+  background-image: url("../assets/images/ApaciaDesine.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.director-quote {
+  display: none;
+}
+.director-card.active img,
+.director-card.active > p {
+  display: none;
+}
+.director-card.active .director-quote {
+  display: block;
+  color: #fff;
+  margin-top: 20px;
+  font-size: 18px;
+  line-height: 28px;
+  text-align: center;
+}
+.director-card button:hover {
+  background-color: #79c8c7;
+}
+.director-card.active button {
+  background-color: #f67e7e;
 }
